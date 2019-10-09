@@ -56,6 +56,10 @@ The Software Package Data Exchange (SPDX) License List is a definitive list of c
 https://github.com/GSA/open-source-policy/blob/master/OpenSource_code/open_source_checklist.md
 
 So you have a project. You want to make it open source. You’re ready to submit it to Code.gov for indexing on our site. Before you sign off on your project, though, you will want to run down our checklist here. We have set up this convenient, easy-to-follow list of things that we need to assure your project is efficiently and effectively indexed on our site.
+
+### Developing with a Security Mindset
+Tips for keeping security in mind when developing with open source dependencies.
+https://medium.com/codedotgov/watching-your-back-end-and-your-front-end-developing-with-a-security-mindset-ed5d73615688
  
 ### Security Checklist
 https://github.com/GSA/open-source-policy/blob/master/OpenSource_code/checkmarx_poc.md
